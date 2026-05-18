@@ -1,4 +1,4 @@
-function addTask(){
+function addTask() {
 
     let input = document.getElementById("taskInput");
 
